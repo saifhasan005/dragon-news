@@ -19,7 +19,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html data-theme='light'
+    <html data-theme='dark'
       lang="en"
       className={` h-full antialiased`}
     >
