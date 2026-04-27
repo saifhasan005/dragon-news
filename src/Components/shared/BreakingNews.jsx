@@ -21,7 +21,7 @@ const BreakingNews = () => {
             <button className='btn btn-secondary'>Latest News</button>
             <Marquee pauseOnHover={true}>
                 {news.map(n=>{
-                   return <span key={n.id}>{n.title}</span>
+                   return <span className='dark: text-black' key={n.id}>{n.title}</span>
                 })}
             </Marquee>
         </div>

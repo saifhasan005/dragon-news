@@ -17,11 +17,13 @@ const LeftsideBar = async ({ activeId }) => {
                     <li
                         key={category.category_id}
                         className={`${activeId === category.category_id
-                                ? "bg-pink-500 text-white"
-                                : "bg-slate-100"
+                            ? "bg-pink-500 text-white"
+                            : "bg-slate-100"
                             } p-2 rounded-md text-md text-center font-bold cursor-pointer text-black`}
                     >
-                        <Link href={`/category/${category.category_id}`}>{category.category_name}</Link>
+                        <Link href={"/?category=" + category.category_id}>
+                            {category.category_name}
+                        </Link>
                     </li>
                 ))}
             </ul>
